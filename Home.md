@@ -6,7 +6,7 @@
   <br>
 </h1>
 
-<h4 align="center">A Go Framework that build from our developement kit. We make our standard to build Go application and focus on simplicity, performance, and maintainability.</h4>
+<p align="center">A Go Framework that build from our developement kit. We make our standard to build Go application and focus on simplicity, performance, and maintainability.</p>
 
 <p align="center">
 <a href="http://makeapullrequest.com">
@@ -15,5 +15,5 @@
   </a>
 </p>
 
-## License
+**License**
 The MIT License (MIT) 2017 - [Kurniaji Gunawan](https://github.com/kurniajigunawan/). Please have a look at the [LICENSE.md](LICENSE.md) for more details.
