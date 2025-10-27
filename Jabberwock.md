@@ -1,10 +1,6 @@
-
-<h1 align="center">
+<div align="center">
   <img src="https://raw.githubusercontent.com/aidapedia/jabberwock/refs/heads/main/logo.png" alt="Jabberwock" width="200">
-  <br>
-  Jabberwock
-  <br>
-</h1>
+</div>
 
 <p align="center">A Go Framework that build from our developement kit. We make our standard to build Go application and focus on simplicity, performance, and maintainability.</p>
 
